@@ -4,6 +4,8 @@
 
 - [Analyze an example image with the visual interface](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Analyze-an-example-image-with-the-visual-interface)
 
+- [Get started with your own file](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Get-started-with-your-own-file)
+
 ## Before you get started
 - Matlab needs to be pre-installed, along with the following Matlab toolboxes: Image Processing Toolbox, Optimization Toolbox
 - Download the AIRLOCALIZE folder containing the code to your computer.
