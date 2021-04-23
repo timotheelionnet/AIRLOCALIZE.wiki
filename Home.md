@@ -51,15 +51,7 @@ The data is in green and the red channel represents pixels that will be consider
 By default, all outputs are saved in the same folder as the original image. If running Airlocalize multiple times on the same image, results will get overwritten without warning.
 
 The main result is the `3DsmFISH_humCells.loc4` file that should have been created in the `examples` folder. It is a tab-delimited text file where each row lists the position of a spot, its intensity, the intensity residuals, the number of the image and/or frame. Spots are ranked by decreasing intensity. The intensity value represent the intensity of the spot summed over all the pixels that contribute to the spot (after subtracting the local background).
-
-x_in_pix	y_in_pix	z_in_pix	integratedIntensity	residuals	image_number
-154.2106747	326.4107555	6.032430021	586054.2902	22218.92085	1
-150.996909	297.9336789	6.347493046	544463.4404	25048.23348	1
-174.2633549	269.3175834	12.07117886	529283.7365	29949.05768	1
-264.8013775	354.7566322	5.609922328	499281.1504	29358.62272	1
-132.7406362	407.4246595	5.190318429	487777.3236	21068.95367	1
-174.0107148	440.1274559	10.5457125	469475.5621	29447.04589	1
-156.6444129	303.9983733	5.615651794	469070.2958	23872.86236	1
+![loc4](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/loc4.png)
 
 ### Parameters
 Airlocalize saves all parameters of the analysis in a dedicated text file `3DsmFISH_humCells.par4`. This file can be subsequently loaded  directly as an argument to Airlocalize to reproduce the analysis using the exact same set of parameters.
