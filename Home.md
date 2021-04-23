@@ -94,6 +94,10 @@ Let's demonstrate this on an one of the example image files.
 
 - the analysis should start and output as before a `.loc4` a `.par4` and a reconstructed image.
 
+The `.par4` file has the same format as a config file and can be used as a template to analyze other images using the same parameters. To do this, duplicate the `.par4` file. Then edit the following:
+- the `dataFileName` entry (enter the path to the new file you want to analyze)
+- the `saveDirName` entry (enter the path to the folder where you want to save the results)
+
 ## Get started with your own file
 You only need your image file. It should be tif, single color channel file; can be either 2D or 3D. Follow the steps above and you should create output results in the same folder as your input image. 
 
