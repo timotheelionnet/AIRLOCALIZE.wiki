@@ -13,7 +13,7 @@ To launch airlocalize, type `AIRLOCALIZE();` in the Matlab command line:
 ![command line launch](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/CommandLineGUI2.png)
 
 ### Analysis Mode
-You will then be asked to choose the analysis mode. We will start with `Single Image File`, which lets you process a single file containing either a 2D image or a 3D z-stack. Select the `Single Image File` button, then click `Next`
+You will then be asked to choose the analysis mode. Let's will start with `Single Image File`, which lets you process a single file containing either a 2D image or a 3D z-stack. Select the `Single Image File` button, then click `Next`
  ![SelectFileMode_SingleImg.png](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/SelectFileMode_SingleImg.png)
 
 ### Select data
@@ -21,14 +21,14 @@ Select the `3DsmFISH_humCells.tif` image located in the `examples` subfolder:
 ![FileChoice](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/FileChoice.png)
 
 ### Choose to set parameters interactively
-In the next window, we choose to:
+In the next window, you will instruct Airlocalize to:
 - set the parameters of the spot size and threshold intensity for the spots interactively (check the two radio buttons marked by the red arrows below)
 - output an image that reconstructs the spots detected (check the radio button marked by a green arrow)
 - all other parameters can be left to default.
 ![parameters window](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/ParametersWindow.png)
 
 ### Measure spot radius interactively
-In the next window, we measure the radius of the spots directly on the image. The interface shows the z-stack we have loaded. We can set the slice of the z-stack using the slider at the bottom. 
+In the next window, you will measure the radius of the spots directly on the image. The interface shows the z-stack we have loaded. You can set the slice of the z-stack using the slider at the bottom. 
 
 In `grab` mode (green status at the center top), the plots on the right represent the intensity in the z-stack along x, y and z lines centered on the current mouse position. If we click the mouse, the interface switches to `snap` mode (red status at the center top), and the plots remain frozen on the position of the click. 
 ![z stack 1](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack1.png)
