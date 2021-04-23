@@ -4,6 +4,8 @@
 
 - [Analyze an example image with the visual interface](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Analyze-an-example-image-with-the-visual-interface)
 
+- [Analyze an example image without the visual interface](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Analyze-an-example-image-without-the-visual-interface)
+
 - [Get started with your own file](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Get-started-with-your-own-file)
 
 ## Before you get started
@@ -76,6 +78,21 @@ Airlocalize saves all parameters of the analysis in a dedicated text file `3DsmF
 The optional output image `3DsmFISH_humCells_spots.tif` represents the spots detected by Airlocalize to enable visual verification of the results. By default, the spots have the size measured by Airlocalize and each spot is assigned its intensity measured by Airlocalize. 
 
 ![reconstruction](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/reconstructedImg.png)
+
+## Analyze an example image without the visual interface
+Once familiar with the interface and parameters, it becomes more practical to skip the user interface altogether and feed the parameters using a configuration file. The syntax is simply `AIRLOCALIZE('path/to/your/config/file');`
+
+Let's demonstrate this on an one of the example image files. 
+
+- First, make sure that Matlab's current folder is set to the AIRLOCALIZE root folder. 
+
+- In the Matlab command line, type:
+
+`AIRLOCALIZE('examples/3DsmFISH_humCells.ini');`
+
+(use a backslash on a PC).
+
+- the analysis should start and output as before a `.loc4` a `.par4` and a reconstructed image.
 
 ## Get started with your own file
 You only need your image file. It should be tif, single color channel file; can be either 2D or 3D. Follow the steps above and you should create output results in the same folder as your input image. 
