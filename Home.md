@@ -80,7 +80,7 @@ The optional output image `3DsmFISH_humCells_spots.tif` represents the spots det
 ![reconstruction](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/reconstructedImg.png)
 
 ## Analyze an example image without the visual interface
-Once familiar with the interface and parameters, it becomes more practical to skip the user interface altogether and feed the parameters using a configuration file. The syntax is simply `AIRLOCALIZE('path/to/your/config/file');`
+Once familiar with the interface and if repeating analyses with the same parameters, it becomes more practical to skip the user interface and feed the parameters using a configuration file. The syntax is simply `AIRLOCALIZE('path/to/your/config/file');`
 
 Let's demonstrate this on an one of the example image files. 
 
