@@ -24,6 +24,18 @@ In the next window, we choose to:
 - all other parameters can be left to default.
 ![parameters window](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/ParametersWindow.png)
 
+In the next window, we measure the size of the spots directly on the image. The interface shows the z-stack we have loaded. We can set the slice of the z-stack using the slider at the bottom. 
+
+In `grab` mode (green status at the center top), the plots on the right represent the intensity in the z-stack along x, y and z lines centered on the current mouse position. If we click the mouse, the interface switches to `snap` mode (red status at the center top), and the plots remain frozen on the position of the click. 
+![z stack 1](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack1.png)
+
+While in `grab` mode, the goal is to center the mouse on top of a spot, then click to switch to `snap` mode. The plots on the right side should remain frozen on an intensity peak (the blue curve is the data, the red line indicates the mouse position). 
+![z stack 2](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack2.png)
+
+Then click on `local gaussian fit`. You will see a fit overlaid to the plots on the right side. If the fit results look reasonable, click on the `Record fit results` in the center bottom.
+![z stack 3](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack3.png)
+
+
 
 
 
