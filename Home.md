@@ -8,5 +8,11 @@
 ## Analyze an image with the visual interface
 This is the easiest way to get started. You only need your image file (tif, single color channel file; can be either 2D or 3D). You will be able to set all parameters visually. Let's demonstrate that on one of the example files.
 
+To launch airlocalize, type `AIRLOCALIZE();` in the Matlab command line:
+![command line launch](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/CommandLineGUI2.png)
+
+You will then be asked to choose the analysis mode. We will start with `Single Image File`, which lets you process a single file containing either a 2D image or a 3D z-stack. Select the `Single Image File` button, then click `Next`
+ ![SelectFileMode_SingleImg.png](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/SelectFileMode_SingleImg.png)
+
 
 
