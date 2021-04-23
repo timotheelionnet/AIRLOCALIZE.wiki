@@ -75,6 +75,7 @@ The optional output image `3DsmFISH_humCells_spots.tif` represents the spots det
 
 ![reconstruction](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/reconstructedImg.png)
 
-
+## Get started with your own file
+You only need your image file. It should be tif, single color channel file; can be either 2D or 3D. Follow the steps above and you should create output results in the same folder as your input image. 
 
 
