@@ -32,8 +32,12 @@ In `grab` mode (green status at the center top), the plots on the right represen
 While in `grab` mode, the goal is to center the mouse on top of a spot, then click to switch to `snap` mode. The plots on the right side should remain frozen on an intensity peak (the blue curve is the data, the red line indicates the mouse position). 
 ![z stack 2](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack2.png)
 
-Then click on `local gaussian fit`. You will see a fit overlaid to the plots on the right side. If the fit results look reasonable, click on the `Record fit results` in the center bottom.
+Then click on `local gaussian fit`. You will see a fit overlaid to the plots on the right side. This fits to spot to a gaussian intensity distribution, and Airlocalize uses the radius of the gaussian as a metric for the radius of the spot.
+If the fit results look reasonable, click on the `Record fit results` in the center bottom.
 ![z stack 3](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/zStack3.png)
+
+The `Fits recorded` counter should increase by one. You can repeat this operation multiple times to record a few spots, in which case Airlocalize will use the average fitted radius across all spots as its spot radius. **You need to record at least one fit to be able to proceed.** When ready to continue, click `Done`.
+
 
 
 
