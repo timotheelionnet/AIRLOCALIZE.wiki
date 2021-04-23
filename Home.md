@@ -1,8 +1,8 @@
 # Airlocalize how-to guide
 
-[Before you get started](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Before-you-get-started) 
+- [Before you get started](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Before-you-get-started) 
 
-[Analyze an image with the visual interface](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Analyze-an-image-with-the-visual-interface)
+- [Analyze an image with the visual interface](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Analyze-an-image-with-the-visual-interface)
 
 ## Before you get started
 - Matlab needs to be pre-installed, along with the following Matlab toolboxes: Image Processing Toolbox, Optimization Toolbox
