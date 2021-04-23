@@ -50,7 +50,7 @@ The data is in green and the red channel represents pixels that will be consider
 ### Localization Results
 By default, all outputs are saved in the same folder as the original image. If running Airlocalize multiple times on the same image, results will get overwritten without warning.
 
-The main result is the `3DsmFISH_humCells.loc4` file that should have been created in the `examples` folder. It is a tab-delimited text file where each row lists the position of a spot, its intensity, the intensity residuals, the number of the image and/or frame. Spots are ranked by decreasing intensity. The intensity value represent the intensity of the spot summed over all the pixels that contribute to the spot (after subtracting the local background).
+The main result is the `3DsmFISH_humCells.loc4` file that should have been created in the `examples` folder. It is a tab-delimited text file where each row lists the position of a spot, its intensity, the intensity residuals, the number of the image and/or frame. Spots are ranked by decreasing intensity. The intensity value represent the intensity of the spot summed over all the pixels that contribute to the spot (after subtracting the local background). Note that Matlab `{x,y}` coordinates are flipped relative to ImageJ/Fiji conventions, so in this case, the brightest spot with coordinates [154.2, 326.4, 6.0] is centered on the voxel [326, 154, 6] in Fiji. 
 ![loc4](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/loc4.png)
 
 ### Parameters
