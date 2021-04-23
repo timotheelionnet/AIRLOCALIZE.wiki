@@ -1,5 +1,8 @@
 # Airlocalize how-to guide
 
+[Before you get started](https://github.com/timotheelionnet/AIRLOCALIZE/wiki#Before-you-get-started)
+
+
 ## Before you get started
 - Matlab needs to be pre-installed, along with the following Matlab toolboxes: Image Processing Toolbox, Optimization Toolbox
 - Download the AIRLOCALIZE folder containing the code to your computer.
