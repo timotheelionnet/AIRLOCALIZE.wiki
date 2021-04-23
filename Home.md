@@ -65,7 +65,7 @@ x_in_pix	y_in_pix	z_in_pix	integratedIntensity	residuals	image_number
 Airlocalize saves all parameters of the analysis in a dedicated text file `3DsmFISH_humCells.par4`. This file can be subsequently loaded  directly as an argument to Airlocalize to reproduce the analysis using the exact same set of parameters.
 
 ### Reconstructed image 
-The optional output image `3DsmFISH_humCells_spots.tif` represents the spots detected by Airlocalize to enable visual verification of the results.
+The optional output image `3DsmFISH_humCells_spots.tif` represents the spots detected by Airlocalize to enable visual verification of the results. By default, the spots have the size measured by Airlocalize and each spot is assigned its intensity measured by Airlocalize. 
 ![reconstruction](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/reconstructedImg.png)
 
 
