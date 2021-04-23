@@ -8,26 +8,26 @@
 ## Analyze an image with the visual interface
 This is the easiest way to get started. You only need your image file (tif, single color channel file; can be either 2D or 3D). You will be able to set all parameters visually. Let's demonstrate that on one of the example files.
 
-###Launch
+### Launch
 To launch airlocalize, type `AIRLOCALIZE();` in the Matlab command line:
 ![command line launch](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/CommandLineGUI2.png)
 
-###Analysis Mode
+### Analysis Mode
 You will then be asked to choose the analysis mode. We will start with `Single Image File`, which lets you process a single file containing either a 2D image or a 3D z-stack. Select the `Single Image File` button, then click `Next`
  ![SelectFileMode_SingleImg.png](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/SelectFileMode_SingleImg.png)
 
-###Select data
+### Select data
 Select the `3DsmFISH_humCells.tif` image located in the `examples` subfolder:
 ![FileChoice](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/FileChoice.png)
 
-###Choose to set parameters interactively
+### Choose to set parameters interactively
 In the next window, we choose to:
 - set the parameters of the spot size and threshold intensity for the spots interactively (check the two radio buttons marked by the red arrows below)
 - output an image that reconstructs the spots detected (check the radio button marked by a green arrow)
 - all other parameters can be left to default.
 ![parameters window](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/ParametersWindow.png)
 
-###Measure spot radius interactively
+### Measure spot radius interactively
 In the next window, we measure the radius of the spots directly on the image. The interface shows the z-stack we have loaded. We can set the slice of the z-stack using the slider at the bottom. 
 
 In `grab` mode (green status at the center top), the plots on the right represent the intensity in the z-stack along x, y and z lines centered on the current mouse position. If we click the mouse, the interface switches to `snap` mode (red status at the center top), and the plots remain frozen on the position of the click. 
@@ -42,7 +42,7 @@ If the fit results look reasonable, click on the `Record fit results` in the cen
 
 The `Fits recorded` counter should increase by one. You can repeat this operation multiple times to record a few spots, in which case Airlocalize will use the average fitted radius across all spots as its spot radius. **You need to record at least one fit to be able to proceed.** When ready to continue, click `Done`.
 
-###Select intensity threshold interactively
+### Select intensity threshold interactively
 In the next window, you will set the threshold to discriminate real spots from background fluctuations. This is done visually here and is subjective at this stage. It is recommended to test different threshold values on images acquired in positive and negative control conditions in order to find the best balance between false positive and false negative detection rates.
 ![thresh](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/thresh.png)
 The data is in green and the red channel represent pixels that will be considered as spot candidates. You can increase or decrease the Detection Threshold `Value` to increase or decrease the stringency of detection. Use the `Show Overlay`/`Hide overlay` button to check what spots get selected. Only a single red pixel is needed on top of a spot for it to become detected. Once the threshold value looks satisfactory, click 'done'. This will close the user interface and launch the analysis. Analyzing the file (a few hundred spots) takes a few seconds on a standard laptop.
