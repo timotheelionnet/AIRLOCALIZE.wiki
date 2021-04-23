@@ -18,7 +18,11 @@ You will then be asked to choose the analysis mode. We will start with `Single I
 Select the `3DsmFISH_humCells.tif` image located in the `examples` subfolder:
 ![FileChoice](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/FileChoice.png)
 
-
+In the next window, we choose to:
+- set the parameters of the spot size and threshold intensity for the spots interactively (check the two radio buttons marked by the red arrows below)
+- output an image that reconstructs the spots detected (check the radio button marked by a green arrow)
+- all other parameters can be left to default.
+![parameters window](https://github.com/timotheelionnet/AIRLOCALIZE/blob/main/doc/ParametersWindow.png)
 
 
 
